@@ -43,12 +43,13 @@ export default function ScienceSection() {
           playsInline
           aria-label="Technology animated background"
         >
-          <source src="/images/5_video.mp4" type="video/mp4" />
+          <source src="/images/3_video.mp4" type="video/mp4" />
         </video>
         <div className="absolute inset-0 bg-black/40" />
         <Container className="relative z-10 flex min-h-[60vh] items-center justify-center py-20 text-center">
           <h2 className="max-w-6xl font-[var(--font-space-grotesk)] text-5xl font-medium leading-tight text-zinc-200 md:text-8xl">
-            Revolutionizing luminescence to power the next generation of technology
+            Revolutionizing luminescence to power the next generation of
+            technology
           </h2>
         </Container>
       </div>
@@ -57,7 +58,11 @@ export default function ScienceSection() {
         <SectionTitle
           title="The Science Behind Our Innovative Solutions"
           action={
-            <Button variant="orange" size="md" aria-label="Learn more about science">
+            <Button
+              variant="orange"
+              size="md"
+              aria-label="Learn more about science"
+            >
               Learn More
             </Button>
           }
@@ -73,8 +78,12 @@ export default function ScienceSection() {
                 className={`pointer-events-none absolute inset-0 bg-gradient-to-br ${item.gradientClass}`}
               />
               <div className="relative z-10">
-                <h3 className="text-4xl font-medium text-zinc-100">{item.title}</h3>
-                <p className="mt-6 text-xl leading-relaxed text-zinc-300">{item.description}</p>
+                <h3 className="text-4xl font-medium text-zinc-100">
+                  {item.title}
+                </h3>
+                <p className="mt-6 text-xl leading-relaxed text-zinc-300">
+                  {item.description}
+                </p>
               </div>
             </Card>
           ))}

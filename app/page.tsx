@@ -12,7 +12,7 @@ export default function Home() {
   return (
     <>
       <Navbar />
-      <main className="overflow-x-hidden bg-black">
+      <main className="overflow-x-hidden bg-white">
         <HeroSection />
         <AboutSection />
         <SolutionsSection />

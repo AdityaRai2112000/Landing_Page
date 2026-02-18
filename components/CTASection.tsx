@@ -6,7 +6,16 @@ export default function CTASection() {
     <section id="careers" className="bg-black py-24 md:py-32">
       <Container>
         <div className="relative overflow-hidden rounded-3xl border border-white/10 p-6 md:p-10">
-          <div className="absolute inset-0 bg-[url('/images/10pg.png')] bg-cover bg-center opacity-70" />
+          <video
+            className="absolute inset-0 h-full w-full object-cover "
+            autoPlay
+            loop
+            muted
+            playsInline
+            aria-label="Animated texture background"
+          >
+            <source src="/images/5_video.mp4" type="video/mp4" />
+          </video>
           <div className="absolute inset-0 bg-black/40" />
 
           <div className="relative z-10 grid gap-8 md:grid-cols-2">
@@ -15,11 +24,15 @@ export default function CTASection() {
                 Have Questions? Let&apos;s Talk!
               </h2>
               <p className="mt-8 max-w-xl text-xl leading-relaxed text-zinc-200 md:text-3xl">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet,
-                consectetur.
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem
+                ipsum dolor sit amet, consectetur.
               </p>
               <div className="mt-10">
-                <Button variant="primary" size="md" aria-label="Get Started from call to action section">
+                <Button
+                  variant="primary"
+                  size="md"
+                  aria-label="Get Started from call to action section"
+                >
                   Get Started
                 </Button>
               </div>

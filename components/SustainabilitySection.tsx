@@ -12,9 +12,9 @@ export default function SustainabilitySection() {
               Sustainability at the heart of Innovation
             </h2>
             <p className="mt-8 text-xl leading-relaxed text-zinc-400 md:text-3xl">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
-              incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur
-              adipiscing elit.
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem
+              ipsum dolor sit amet, consectetur adipiscing elit.
             </p>
             <div className="mt-10">
               <Button variant="primary" size="md" aria-label="Get into details">
@@ -24,13 +24,18 @@ export default function SustainabilitySection() {
           </div>
 
           <div className="relative h-[320px] w-full overflow-hidden rounded-3xl md:h-[520px] md:w-1/2">
-            <Image
-              src="/images/8pg.png"
-              alt="Sustainability visual"
-              fill
-              className="object-cover"
-            />
-            <div className="absolute inset-0 bg-gradient-to-l from-transparent via-black/30 to-black/60" />
+            <video
+              className="absolute inset-0 h-full w-full object-cover opacity-90"
+              autoPlay
+              loop
+              muted
+              playsInline
+              aria-label="Solutions animated background"
+            >
+              <source src="/images/4_video.mp4" type="video/mp4" />
+            </video>
+
+            <div className="absolute inset-0 bg-gradient-to-l from-transparent" />
           </div>
         </div>
       </Container>
